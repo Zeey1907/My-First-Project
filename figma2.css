@@ -1,0 +1,122 @@
+.dyg{
+    margin: 0px;
+    padding: 0px;
+    box-sizing: border-box;
+}
+.numb{
+    display: flex;
+    gap:20px;
+}
+.nin{
+    display: flex;
+    gap: 200px;
+    width: 1392;
+height: 58;
+top: 98px;
+left: 298px;
+
+
+}
+.jst{
+    color: blue;
+}
+.blaq{
+    width: 213px;
+height: 58px;
+left: 1179px;
+border-radius: 29.5px;
+padding-top: 14px;
+padding-right: 47px;
+padding-bottom: 14px;
+padding-left: 47px;
+background-color: blue;
+color: whitesmoke;
+
+}
+.sayo{
+    display: flex;
+    gap: 250px;
+    justify-content: center;
+}
+.tise{
+    width: 730px;
+height: 187px;
+top: 310px;
+left: 960px;
+font-family: Poppins;
+font-weight: 400;
+font-style: Regular;
+font-size: 19px;
+line-height: 41.5px;
+letter-spacing: 0%;
+
+
+
+}
+.simi{
+    width: 573;
+height: 289;
+top: 343px;
+left: 298px;
+font-family: Poppins;
+font-weight: 500;
+font-size: 52px;
+line-height: 86px;
+letter-spacing: 0%;
+color: black;
+
+
+}
+.rem{
+    width: 547;
+height: 233;
+top: 664px;
+left: 307px;
+
+}
+.rema{
+    width: 271;
+height: 233;
+top: 664px;
+left: 886px;
+
+}
+.sug{
+    width: 531;
+height: 233;
+top: 664px;
+left: 1189px;
+
+
+}
+.milk{
+    width: 381;
+height: 233;
+top: 929px;
+left: 307px;
+
+}
+.morn{
+    width: 434;
+height: 233;
+top: 929px;
+left: 722px;
+}
+.corn{
+    width: 531;
+height: 233;
+top: 929px;
+left: 1190px;
+}
+.gpt{
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 10px;
+}
+.xus{
+    background-image: url(/6e9b6f7e1079313db2ad241e1a9020c202886c5a.png );
+    padding: 84px;
+}
+.hhh{
+    padding: 32px;
+}

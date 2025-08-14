@@ -1,0 +1,137 @@
+* {
+  margin: 0px;
+  padding: 0px;
+  box-sizing: border-box;
+  margin: auto;
+}
+.rema {
+  background-image: url(/6e9b6f7e1079313db2ad241e1a9020c202886c5a.png);
+  background-size: cover;
+}
+.kel {
+  display: flex;
+  gap: 60px;
+}
+.ozeba {
+  width: 213;
+  height: 58;
+  left: 1179px;
+  justify-content: space-between;
+  padding-top: 14px;
+  padding-right: 47px;
+  padding-bottom: 14px;
+  padding-left: 47px;
+  border-radius: 29.5px;
+  color: whitesmoke;
+  background-color: blue;
+}
+.azaman {
+  display: flex;
+  gap: 75px;
+}
+.hhh {
+  width: 573;
+  height: 39;
+  top: 246px;
+  left: 298px;
+  font-family: Poppins;
+  font-weight: 700;
+  font-size: 19px;
+  line-height: 86px;
+  letter-spacing: 42%;
+  margin: auto;
+  padding-bottom: 16px;
+}
+.sss {
+  color: blue;
+}
+.ccc {
+  width: 573;
+  height: 289;
+  top: 301px;
+  left: 298px;
+  font-family: Poppins;
+  font-weight: 700;
+  font-size: 72px;
+  line-height: 86px;
+  color: black;
+}
+.ggg {
+  display: flex;
+  justify-content: space-between;
+}
+.fff {
+  width: 645;
+  height: 545;
+  top: 246px;
+  left: 1045px;
+}
+.bbb {
+  display: flex;
+  justify-content: space-between;
+  position: relative;
+}
+.gbam {
+  width: 485;
+  height: 316;
+  top: 986px;
+  left: 1205px;
+  font-family: Poppins;
+  font-weight: 400;
+  font-style: Regular;
+  font-size: 19px;
+  line-height: 41.5px;
+  letter-spacing: 0%;
+  color: #fff;
+  background-color: blue;
+
+  width: 700px;
+  height: 300px;
+  text-align: center;
+  margin-top: 100px;
+}
+.kkk {
+  margin-top: 203px;
+}
+rrr {
+  position: absolute;
+  right: -50px;
+}
+@media screen and (max-width: 1024px) {
+  .ozeba {
+    color: red;
+  }
+}
+@media screen and (max-width: 1024px) {
+  .gbam {
+    background-color: red;
+  }
+}
+@media screen and (max-width: 768px) {
+  .gbam {
+    background-color: blue;
+  }
+}
+@media screen and (max-width: 425px) {
+  .kel{
+    display: none;
+  }
+  }
+
+@media screen and (max-width: 376px) {
+  .gbam {
+    background-color: yellow;
+  }
+}
+@media screen and (max-width: 320px) {
+  .gbam {
+    background-color: blueviolet;
+  }
+}
+@media screen and (max-width: 768px) {
+  .ggg{
+    flex-direction: column;
+
+  }
+  }
+

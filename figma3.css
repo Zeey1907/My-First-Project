@@ -1,0 +1,72 @@
+.tweet{
+    display: flex;
+    gap: 75px; 
+}
+.rst{
+    display: flex;
+    gap: 100px;
+    background-image: url(/6e9b6f7e1079313db2ad241e1a9020c202886c5a.png);
+    background-size: cover;
+}
+.cees{
+    width: 213;
+height: 58;
+left: 1179px;
+justify-content: space-between;
+border-radius: 29.5px;
+padding-top: 14px;
+padding-right: 47px;
+padding-bottom: 14px;
+padding-left: 47px;
+background-color: blue;
+color: whitesmoke;
+
+}
+.qqq{
+    width: 573;
+height: 39;
+top: 311px;
+left: 298px;
+font-family: Poppins;
+font-weight: 700;
+font-size: 19px;
+line-height: 86px;
+letter-spacing: 42%;
+margin-bottom: 0%;
+
+
+}
+.yyy{
+    font-family: Poppins;
+font-weight: 700;
+font-size: 72px;
+line-height: 86px;
+letter-spacing: 0%;
+width: 767;
+height: 101;
+top: 343px;
+left: 298px;
+margin-top: 0%;
+
+}
+.uuu{
+    width: 1920;
+height: 433;
+top: 552px;
+}
+.easy{
+ width: 1460;
+height: 187;
+top: 1046px;
+left: 307px;
+font-family: Poppins;
+font-weight: 400;
+font-style: Regular;
+font-size: 23px;
+line-height: 50px;
+letter-spacing: 0%;
+
+
+}
+
+
